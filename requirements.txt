@@ -1,0 +1,25 @@
+# Dependencies detected from project imports
+# Install with: python -m pip install -r requirements.txt
+
+# HTTP client
+requests==2.31.0
+
+# OpenAI Python SDK (used in the openai-based scripts)
+openai==1.31.0
+
+# The project imports `foundry_local`. This package may be provided
+# by your Foundry Local distribution and might not be on PyPI.
+# If it's available on PyPI use the package name below (no version pins)
+# otherwise install the wheel or package from your vendor or local path.
+foundry_local
+
+# If you rely on dotenv files for configuration, uncomment below
+python-dotenv==1.0.0
+
+# Agent Framework (your script suggests a pre-release)
+# The package may currently be published as a pre-release; to install the
+# latest pre-release use: python -m pip install --pre agent-framework
+agent-framework
+
+# Azure identity helpers used by the sample (AzureCliCredential)
+azure-identity
