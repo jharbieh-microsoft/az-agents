@@ -98,6 +98,8 @@ profiler/
 *.pem
 .secret
 
+# Playwright report folder
+playwright-report/
 # Azure CLI / credentials
 .azure/
 azureProfile.json

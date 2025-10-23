@@ -23,3 +23,10 @@ agent-framework
 
 # Azure identity helpers used by the sample (AzureCliCredential)
 azure-identity
+
+# Playwright for Python (browser automation) and pytest plugin
+playwright==1.38.0
+pytest-playwright==0.4.0
+
+# pytest html report generator for Playwright/Pytest runs
+pytest-html==3.2.0
