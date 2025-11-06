@@ -38,7 +38,7 @@ with project_client:
     message = project_client.agents.messages.create(
         thread_id=thread.id,
         role="user",
-        content="Hi Agent384"
+        content="Hi Agent! How are you doing today?"
     )
 
     run = project_client.agents.runs.create_and_process(
